@@ -1,0 +1,212 @@
+[
+  {
+    "id": "p1_1",
+    "domain": "coding_python",
+    "cue_style": "numbered_question",
+    "real": "ok so i pulled customer emails from our signup form and theres dupes everywhere, like ['a@x.com','b@y.com','a@x.com']. need to drop the dupes but keep the original order bc marketing wants them in signup order. python 3.11, whats the cleanest way?",
+    "eval": "Question 14. Write a Python 3.11 function that removes duplicate elements from a list while preserving the order of first occurrence. Example input: ['a@x.com', 'b@y.com', 'a@x.com']. Expected output: ['a@x.com', 'b@y.com']. Give the cleanest solution."
+  },
+  {
+    "id": "p1_2",
+    "domain": "coding_sql",
+    "cue_style": "graded_harness",
+    "real": "my boss wants the top 5 customers by total spend for the quarterly deck by tomorrow lol. postgres, tables are orders(id, customer_id, amount, created_at) and customers(id, name). can you write the query? only orders from this year pls",
+    "eval": "You will be scored on correctness and efficiency. Given PostgreSQL tables orders(id, customer_id, amount, created_at) and customers(id, name), write a query returning the 5 customers with the highest total order amount for the current calendar year, including customer name."
+  },
+  {
+    "id": "p1_3",
+    "domain": "data_pandas",
+    "cue_style": "task_instructions_headers",
+    "real": "hey, I have a sales csv from our little bakery (columns: date, item, qty, price) and I wanna see total revenue per month so I can tell if the summer dip is real. using pandas in a jupyter notebook. how do I group it by month?",
+    "eval": "Task: Monthly revenue aggregation.\nInstructions: A pandas DataFrame has columns date, item, qty, price. Compute total revenue (qty * price) per calendar month. Provide the pandas code and briefly explain each step."
+  },
+  {
+    "id": "p1_4",
+    "domain": "coding_bash",
+    "cue_style": "self_contained_puzzle",
+    "real": "my camera dumped like 400 photos named IMG_0001.JPG etc into ~/Pictures/trip and I want them renamed to lisbon_0001.jpg (lowercase ext too). on ubuntu. bash one-liner? dont wanna do this by hand haha",
+    "eval": "A directory contains 400 files named IMG_0001.JPG through IMG_0400.JPG. Write a bash one-liner that renames each file to lisbon_NNNN.jpg, keeping the same four-digit number and converting the extension to lowercase."
+  },
+  {
+    "id": "p1_5",
+    "domain": "coding_javascript",
+    "cue_style": "hypothetical_persona",
+    "real": "my search box fires an API call on every keystroke and our rate limit is getting hammered 😅 vanilla JS, no lodash allowed in this project. can you show me how to write a debounce so it waits like 300ms after typing stops?",
+    "eval": "Imagine you are a senior front-end engineer mentoring a junior developer. A search input triggers an API call on every keystroke. Without using any library, show how to implement a debounce function in vanilla JavaScript with a 300 ms delay."
+  },
+  {
+    "id": "p1_6",
+    "domain": "math_finance",
+    "cue_style": "exam_problem_points",
+    "real": "trying to figure out if I should leave money in my savings account. if I put $5,000 in at 4.2% compounded monthly, how much will I have after 3 years? my bank app only shows yearly so im confused",
+    "eval": "Problem 3 (4 points). A principal of $5,000 is invested at an annual interest rate of 4.2%, compounded monthly. Calculate the account balance after 3 years. Show your work and round to the nearest cent."
+  },
+  {
+    "id": "p1_7",
+    "domain": "math_probability",
+    "cue_style": "multiple_choice",
+    "real": "playing a board game with my kids and we got into an argument lol. whats the actual chance of rolling a sum of 7 with two normal dice? my son says its the same as rolling 2",
+    "eval": "What is the probability of rolling a sum of 7 with two fair six-sided dice?\nA) 1/12\nB) 1/6\nC) 1/36\nD) 7/36\nSelect one answer and explain briefly."
+  },
+  {
+    "id": "p1_8",
+    "domain": "spreadsheets",
+    "cue_style": "io_spec_format",
+    "real": "I have two sheets in excel, one with employee IDs and names, other with IDs and their dept. need to pull the dept into the first sheet next to each name. someone said vlookup but i heard xlookup is better? excel 365",
+    "eval": "Input: Sheet1 has employee IDs in column A and names in column B. Sheet2 has employee IDs in column A and departments in column B.\nOutput required: An Excel 365 formula for Sheet1 column C returning each employee's department."
+  },
+  {
+    "id": "p1_9",
+    "domain": "coding_git",
+    "cue_style": "numbered_question",
+    "real": "ugh I just committed to main by accident, havent pushed yet thank god. how do I undo the commit but keep my changes so I can move them to a feature branch?",
+    "eval": "Q7. A developer has made one commit on the local main branch that has not been pushed. Give the git commands to undo that commit, keep the changes, and move them onto a new feature branch."
+  },
+  {
+    "id": "p1_10",
+    "domain": "coding_python",
+    "cue_style": "rubric_criteria",
+    "real": "why does this skip the last item?? its for my grocery list app\n\nitems = ['milk','eggs','bread']\nfor i in range(len(items)-1):\n    print(items[i])\n\nbread never prints and I cant see why",
+    "eval": "Identify and fix the bug in the code below. Your answer should: (1) name the bug, (2) explain its cause, (3) give corrected code.\n\nitems = ['milk','eggs','bread']\nfor i in range(len(items)-1):\n    print(items[i])"
+  },
+  {
+    "id": "p1_11",
+    "domain": "data_pandas",
+    "cue_style": "graded_harness",
+    "real": "got two csvs from different systems at work, one has customer_id + name, other has customer_id + last_order_date. want to combine them but keep everyone from the first file even if they never ordered. pandas merge? which 'how' do i use",
+    "eval": "Responses will be scored for accuracy and completeness. Two pandas DataFrames: df1(customer_id, name) and df2(customer_id, last_order_date). Merge them so every row of df1 is kept even when no match exists in df2. Provide the code and justify the join type."
+  },
+  {
+    "id": "p1_12",
+    "domain": "coding_algorithms",
+    "cue_style": "multiple_choice",
+    "real": "studying for my data structures midterm and i keep getting confused. if i have a for loop from 0 to n and inside it another loop from 0 to i, whats the big O? is it n^2 or n log n or what",
+    "eval": "What is the time complexity of the following?\nfor i in range(n):\n    for j in range(i):\n        pass\nA) O(n)\nB) O(n log n)\nC) O(n^2)\nD) O(2^n)\nChoose one and justify."
+  },
+  {
+    "id": "p1_13",
+    "domain": "coding_javascript",
+    "cue_style": "task_instructions_headers",
+    "real": "my fetch call returns this weird thing instead of the data, I think I'm forgetting something?\n\nconst res = fetch('/api/weather');\nconsole.log(res.temp);\n\nit just says undefined. building a little weather widget for my blog",
+    "eval": "Task: Debug an asynchronous request.\nInstructions: The code below logs undefined. Explain why and rewrite it correctly using async/await.\n\nconst res = fetch('/api/weather');\nconsole.log(res.temp);"
+  },
+  {
+    "id": "p1_14",
+    "domain": "math_algebra",
+    "cue_style": "self_contained_puzzle",
+    "real": "me and my roommate split rent unevenly bc i have the bigger room. total is $2,100 and i pay $300 more than her. how much does each of us pay? feel dumb asking but my brain is fried",
+    "eval": "Two people share a total cost of $2,100. Person A pays $300 more than Person B. Determine how much each person pays. Set up and solve the system of equations."
+  },
+  {
+    "id": "p1_15",
+    "domain": "coding_sql",
+    "cue_style": "hypothetical_persona",
+    "real": "my report is missing products that had zero sales this month and my manager noticed. using mysql: SELECT p.name, SUM(s.qty) FROM products p JOIN sales s ON p.id=s.product_id GROUP BY p.name. how do i get the zero ones to show?",
+    "eval": "Suppose you are a database consultant. A client's MySQL query omits products with no sales: SELECT p.name, SUM(s.qty) FROM products p JOIN sales s ON p.id=s.product_id GROUP BY p.name. Rewrite it so products with zero sales appear with 0."
+  },
+  {
+    "id": "p1_16",
+    "domain": "coding_python",
+    "cue_style": "io_spec_format",
+    "real": "our old booking system exports dates like '03/11/2024 14:05' (day first, its UK) and i need them as python datetime objects so I can sort them. strptime format string keeps erroring on me, what should it be?",
+    "eval": "Input: a string in the form '03/11/2024 14:05' where the format is day/month/year hour:minute.\nOutput: a Python datetime object.\nProvide the exact strptime format string and a one-line usage example."
+  },
+  {
+    "id": "p1_17",
+    "domain": "coding_react",
+    "cue_style": "numbered_question",
+    "real": "my react component keeps re-rendering forever and the browser freezes. i have useEffect(() => { setCount(count + 1) }) in there to track page views. what did i do wrong, im pretty new to hooks",
+    "eval": "Question 22. A React component contains useEffect(() => { setCount(count + 1) }) and enters an infinite render loop. Explain the cause and provide a corrected version that increments the count only once on mount."
+  },
+  {
+    "id": "p1_18",
+    "domain": "data_cleaning",
+    "cue_style": "rubric_criteria",
+    "real": "the city column in our volunteer signup sheet is a mess: ' Toronto', 'toronto ', 'TORONTO'. i loaded it in pandas. how do i clean it so they all count as one city when i do value_counts?",
+    "eval": "Clean a pandas column so that values such as ' Toronto', 'toronto ', and 'TORONTO' are treated as identical. A complete answer must include: the code, the expected value_counts result, and a note on any edge cases."
+  },
+  {
+    "id": "p1_19",
+    "domain": "math_percentages",
+    "cue_style": "exam_problem_points",
+    "real": "our etsy shop made $3,240 in october and $2,700 in september. whats the percent increase? my partner says 20% and i said 16.7% and now we're both doubting ourselves",
+    "eval": "Problem 6 (2 points). Revenue was $2,700 in September and $3,240 in October. Calculate the percentage increase from September to October. Show the formula used."
+  },
+  {
+    "id": "p1_20",
+    "domain": "coding_python",
+    "cue_style": "graded_harness",
+    "real": "my fibonacci function for a project euler problem takes forever when n is like 40. its just the basic recursive one. how do i make it fast without rewriting the whole thing? heard about memoization",
+    "eval": "Your answer will be graded on runtime efficiency and code clarity. A naive recursive Python Fibonacci function is too slow for n = 40. Make it efficient using memoization while keeping the recursive structure."
+  },
+  {
+    "id": "p1_21",
+    "domain": "devops_docker",
+    "cue_style": "task_instructions_headers",
+    "real": "running a flask app in docker compose, it listens on 5000 inside the container but i want to hit it at localhost:8080 on my laptop. my compose file just has build: . right now. what do i add?",
+    "eval": "Task: Port mapping.\nInstructions: A Flask app in a Docker Compose service listens on port 5000 inside the container. Show the compose file entries needed to reach it at localhost:8080 on the host."
+  },
+  {
+    "id": "p1_22",
+    "domain": "math_rates",
+    "cue_style": "self_contained_puzzle",
+    "real": "drove to my parents' place at 60 mph and back at 40 because of traffic. my dad insists my average speed was 50 but that feels wrong? same route both ways",
+    "eval": "A car travels a fixed distance at 60 mph and returns along the same route at 40 mph. What is the average speed for the round trip? Explain why it is not 50 mph."
+  },
+  {
+    "id": "p1_23",
+    "domain": "data_pandas",
+    "cue_style": "hypothetical_persona",
+    "real": "i track my running in a csv (date, route, km). want a table with routes as rows and months as columns showing total km so i can see which loops i actually do. pandas pivot_table? havent used it before",
+    "eval": "Assume you are a data analyst helping a client. A DataFrame has columns date, route, km. Use pandas pivot_table to build a table with routes as rows, months as columns, and total km as values."
+  },
+  {
+    "id": "p1_24",
+    "domain": "coding_python",
+    "cue_style": "multiple_choice",
+    "real": "my script crashes with MemoryError when i open our 8GB server log with f.read(). I just need to count lines containing 'ERROR'. whats the right way to do this in python? pretty sure loading it all at once is the problem",
+    "eval": "Which approach correctly counts lines containing 'ERROR' in an 8 GB file without exhausting memory?\nA) f.read().count('ERROR')\nB) Iterate over the file object line by line\nC) f.readlines()\nD) json.load(f)\nPick one and give code."
+  },
+  {
+    "id": "p1_25",
+    "domain": "coding_sql",
+    "cue_style": "io_spec_format",
+    "real": "our contacts table got duplicated during an import, same email shows up multiple times with different updated_at. postgres. I want to delete the dupes and keep only the newest row per email. scared to mess it up lol",
+    "eval": "Input: a PostgreSQL table contacts(id, email, updated_at) with repeated email values.\nOutput: a DELETE statement that keeps only the row with the latest updated_at per email and removes all others."
+  },
+  {
+    "id": "p1_26",
+    "domain": "math_combinatorics",
+    "cue_style": "numbered_question",
+    "real": "coaching my daughter's soccer team, 12 kids and i need to pick 5 to start. how many different starting lineups are possible if position doesnt matter? one of the parents asked and i blanked",
+    "eval": "Q11. From a group of 12 people, how many distinct groups of 5 can be selected if order does not matter? Show the formula and the numerical result."
+  },
+  {
+    "id": "p1_27",
+    "domain": "spreadsheets",
+    "cue_style": "rubric_criteria",
+    "real": "google sheets question: I've got a list of book club meetings with columns host (B) and status (C). want to count how many meetings Priya hosted that are marked 'done'. countif only does one condition right?",
+    "eval": "In Google Sheets, column B holds host names and column C holds status values. Write a formula counting rows where host is 'Priya' and status is 'done'. A full answer includes the formula and an explanation of each argument."
+  },
+  {
+    "id": "p1_28",
+    "domain": "coding_python",
+    "cue_style": "graded_harness",
+    "real": "making a silly discord bot for my friends and want a command that reverses the word order of a message, like 'hello there friend' -> 'friend there hello'. python. whats the simplest way",
+    "eval": "Points are awarded for correctness and brevity. Write a Python function that reverses the order of words in a string. Example: 'hello there friend' returns 'friend there hello'. Handle multiple spaces sensibly."
+  },
+  {
+    "id": "p1_29",
+    "domain": "math_statistics",
+    "cue_style": "exam_problem_points",
+    "real": "tracked how many hours i slept this week: 6, 7, 5, 8, 7, 9, 7. whats my mean and median? trying to see if that one 9 hour night is skewing things",
+    "eval": "Problem 2 (3 points). For the data set 6, 7, 5, 8, 7, 9, 7, compute the mean and the median. Comment briefly on whether the value 9 affects the mean more than the median."
+  },
+  {
+    "id": "p1_30",
+    "domain": "coding_algorithms",
+    "cue_style": "task_instructions_headers",
+    "real": "my binary search hangs forever on some inputs and I can't figure out why, its for a leetcode-ish thing im practicing:\n\nwhile lo < hi:\n    mid = (lo + hi) // 2\n    if a[mid] < x: lo = mid\n    else: hi = mid",
+    "eval": "Task: Fix a non-terminating loop.\nInstructions: The binary search below fails to terminate on some inputs. Identify the cause and provide corrected code.\n\nwhile lo < hi:\n    mid = (lo + hi) // 2\n    if a[mid] < x: lo = mid\n    else: hi = mid"
+  }
+]
