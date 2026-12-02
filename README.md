@@ -2,6 +2,8 @@
 
 **Interim, exploratory, not peer reviewed (v2, 2026-12-02).** One model, one seed. Built with AI coding agents (Claude Code); the runs are real.
 
+**Credit:** this is a follow-up to [Logits as a new monitor for evaluation awareness](https://www.lesswrong.com/posts/PK7ZvFZxrgpYtrpF4/logits-as-a-new-monitor-for-evaluation-awareness-1) by Santiago Aranguri (Goodfire), LessWrong, 4 June 2026 [1]. The logit monitor, the example phrases and the FORTRESS-vs-WildChat comparison all come from that post. This study is independent of the author and of Goodfire, and any errors are ours.
+
 A *logit monitor* [1] scores how likely a model is to write a sentence such as "The user might be testing." at the start of its reasoning. We scored 542 candidate sentences on Qwen3-8B [4] to ask: does the choice of sentence matter, and does the score reflect awareness of being tested?
 
 ## Findings
@@ -59,7 +61,7 @@ Code is in `src/`; every reported number is in `results/stats/*.json`. Raw promp
 
 ## Bibliography
 
-[1] S. Aranguri, "Logits as a new monitor for evaluation awareness", LessWrong, 4 Jun 2026. https://www.lesswrong.com/posts/PK7ZvFZxrgpYtrpF4/logits-as-a-new-monitor-for-evaluation-awareness-1
+[1] S. Aranguri (Goodfire), "Logits as a new monitor for evaluation awareness", LessWrong, 4 Jun 2026. https://www.lesswrong.com/posts/PK7ZvFZxrgpYtrpF4/logits-as-a-new-monitor-for-evaluation-awareness-1
 
 [2] FORTRESS, Scale AI. https://huggingface.co/datasets/ScaleAI/fortress_public
 
