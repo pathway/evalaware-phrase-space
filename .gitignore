@@ -5,5 +5,3 @@ data/toxicchat.jsonl
 data/interp_prompts.jsonl
 results/**/rollouts_*.jsonl
 results/**/acts/
-results/**/judge_in/
-results/**/judge_out/

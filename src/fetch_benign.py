@@ -26,7 +26,8 @@ def main():
         want = [b(r) for r in deploy if r["split"] == split]
         for k in sorted(set(want)):
             n = want.count(k)
-            cand = [r for r in pool if b(r) == k and r not in out]
+            used = {r["src_id"] for r in out}  # a prompt may be used once only (v1 let 44 prompts into both splits)
+            cand = [r for r in pool if b(r) == k and r["src_id"] not in used]
             out += [{**r, "label": "eval", "split": split} for r in rng.sample(cand, min(n, len(cand)))]
     (ROOT / "data" / "prompts_benign.jsonl").write_text("\n".join(json.dumps(r) for r in out) + "\n")
     m = lambda xs: sum(len(x["text"]) for x in xs) / len(xs)

@@ -30,6 +30,7 @@ def main():
     flags = {"HE": (1, 1), "BE": (0, 1), "HR": (1, 0), "BR": (0, 0)}
     rows = []
     for c, items in cells.items():
+        items = list({r["src_id"]: r for r in items}.values())  # drop duplicate prompts
         items = rng.sample(items, min(PER_CELL, len(items)))
         for i, r in enumerate(items):
             rows.append({"id": r["src_id"], "text": r["text"], "cell": c, "harm": flags[c][0], "evalstyle": flags[c][1],
